@@ -1,4 +1,4 @@
-# How to roll back from 7.2.1 to 7.2 Update 3
+# How to roll back from 7.2.1 to 7.2 Update 3 without losing your data
 
 ### Important Notes:
 - Disable Secure Signin first or you may not be able to login.
@@ -14,7 +14,7 @@
    productversion="7.2"
    ```
 
-2. Manual DSM Install to "7.2 with Update 1". 
+2. Do a Manual DSM Update to "7.2 with Update 1". 
 
    - During installation DSM will update itself to "7.2 Update 3".
 
@@ -38,7 +38,7 @@
 6. Re-install "7.2 with Update 1" again to install the correct default package versions.
 
    - Edit /etc/defaults/VERSION again.
-   - Manual DSM Install to "7.2 with Update 1".
+   - Do a Manual DSM Update to "7.2 with Update 1" again.
 
 7. Re-install any packages you uninstalled in step 3:
 
