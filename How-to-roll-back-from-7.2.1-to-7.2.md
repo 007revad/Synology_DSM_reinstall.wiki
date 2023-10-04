@@ -18,7 +18,7 @@
 
    - During installation DSM will update itself to "7.2 Update 3".
 
-3. Once NAS has finished rebooting refresh the browser and login. It didn't auto-refresh like normal.
+3. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
 
 4. Uninstall incompatible packages from Package Center that are shown as needing Repair.
 
