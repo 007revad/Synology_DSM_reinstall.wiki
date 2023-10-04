@@ -20,14 +20,14 @@
 
 3. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
 
-   You'll notice some things are broken so we need to fix those.
-   - Storage Manager will be broken (because the 7.2.1 Storage Manager package is still installed).
+   You'll notice some things are currently broken because they are 7.2.1 versions:
+   - Storage Manager will be broken (because the DSM 7.2.1 Storage Manager package is still installed).
    - Some packages show in Package Manager as needing repair but they cannot be repaired.
    - Some default packages show in Package Manager as incompatible.
 
-4. Uninstall incompatible packages from Package Center that are shown as needing Repair.
+4. Uninstall the packages from Package Center that are shown as needing Repair.
 
-   For me I only had these 2 packages. You may have different packages.
+   I only had these 2 packages. You may have different packages.
 
    - Synology Photos
    - Synology Application Service
@@ -47,7 +47,7 @@
 
 7. Re-install any packages you uninstalled in step 3:
 
-   For me I only had these 2 packages. You may have different packages.
+   I only had these 2 packages. You may have different packages.
 
    - Synology Photos
    - Synology Application Service
