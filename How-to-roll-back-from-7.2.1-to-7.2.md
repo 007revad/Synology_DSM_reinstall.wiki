@@ -20,6 +20,11 @@
 
 3. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
 
+   You'll notice some things are broken so we need to fix those.
+   - Storage Manager will be broken (because the 7.2.1 Storage Manager package is still installed).
+   - Some packages show in Package Manager as needing repair but they cannot be repaired.
+   - Some default packages show in Package Manager as incompatible.
+
 4. Uninstall incompatible packages from Package Center that are shown as needing Repair.
 
    For me I only had these 2 packages. You may have different packages.
