@@ -13,6 +13,7 @@
    base="64569"
    productversion="7.2"
    ```
+   ![](https://github.com/007revad/Synology_DSM_reinstall/blob/main/images/version-edited.png)
 
 2. Download DSM "7.2-64570 (with Update 1)" for your Synology NAS model [from here](https://archive.synology.com/download/Os/DSM/7.2-64570-1-NanoPacked).
 
@@ -28,6 +29,8 @@
       - Storage Manager will be broken (because the DSM 7.2.1 Storage Manager package is still installed).
       - Some packages show in Package Manager as needing repair but they fail to repair.
       - Some default packages show in Package Manager as incompatible.
+
+   ![](https://github.com/007revad/Synology_DSM_reinstall/blob/main/images/broken-packages_to-fix_sml.png)
 
 5. Click Repair All to repair packages that can repair.
 
