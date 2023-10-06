@@ -1,7 +1,7 @@
 ## How to roll back from 7.2.1 to 7.2 Update 3 without losing your data
 
 ### Important Notes:
-- Disable Secure Signin first or you may not be able to login.
+- If you use 2FA or Passwordless Sign-In you should temporarily disable them or you may not be able to login.
 - Backup your important data and settings... just in case.
 
 ### Steps to roll back from 7.2.1 to 7.2 Update 3
