@@ -6,7 +6,7 @@
 
 ### Steps to roll back from 7.2.1 to 7.2 Update 3
 
-1. Edit /etc/defaults/VERSION to change these lines
+1. Via SSH edit /etc/defaults/VERSION to change these lines
    ```
    micro="0"
    buildnumber="64569"
@@ -14,41 +14,49 @@
    productversion="7.2"
    ```
 
-2. Do a Manual DSM Update to "7.2 with Update 1". 
+2. Download DSM "7.2-64570 (with Update 1)" for your Synology NAS model [from here](https://archive.synology.com/download/Os/DSM/7.2-64570-1-NanoPacked).
 
-   - During installation DSM will update itself to "7.2 Update 3".
+3. Do a Manual DSM Update to "7.2 with Update 1". 
 
-3. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
+   - Go to "Control Panel > Update & Restore > Manual DSM Update".
+   - Browse to the DSM .pat file you downloaded in step 2 and click Open then OK.
+   - **Note:** During installation DSM will update itself to "7.2 Update 3".
 
-   You'll notice some things are currently broken because they are 7.2.1 versions:
-   - Storage Manager will be broken (because the DSM 7.2.1 Storage Manager package is still installed).
-   - Some packages show in Package Manager as needing repair but they cannot be repaired.
-   - Some default packages show in Package Manager as incompatible.
+4. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
 
-4. Uninstall the packages from Package Center that are shown as needing Repair.
+   - You'll notice some things are currently broken because they are 7.2.1 versions:
+      - Storage Manager will be broken (because the DSM 7.2.1 Storage Manager package is still installed).
+      - Some packages show in Package Manager as needing repair but they fail to repair.
+      - Some default packages show in Package Manager as incompatible.
 
-   I only had these 2 packages. You may have different packages.
+5. Click Repair All to repair packages that can repair.
 
-   - Synology Photos
-   - Synology Application Service
+6. Uninstall the remaining packages from Package Center that are shown as needing Repair (the ones that fail to repair).
 
-5. Uninstall incompatible default packages via SSH:
+   - You may have different unrepairable packages than the 2 I had:
+      - Synology Photos
+      - Synology Application Service
+
+7. Uninstall incompatible default packages via SSH:
    ```
-   synopkg uninstall StorageManager
-   synopkg uninstall QuickConnect
-   synopkg uninstall ScsiTarget
-   synopkg uninstall SecureSignIn
+   sudo synopkg uninstall StorageManager
+   sudo synopkg uninstall QuickConnect
+   sudo synopkg uninstall ScsiTarget
+   sudo synopkg uninstall SecureSignIn
    ```
 
-6. Re-install "7.2 with Update 1" again to install the correct default package versions.
+8. Re-install "7.2 with Update 1" again to install the correct default package versions.
 
-   - Edit /etc/defaults/VERSION again.
-   - Do a Manual DSM Update to "7.2 with Update 1" again.
+   - Edit /etc/defaults/VERSION again to change these lines:
+      ```
+      buildnumber="64569"
+      base="64569"
+      ```
+   - Do a Manual DSM Update to "7.2 with Update 1" again the same as step 3.
 
-7. Re-install any packages you uninstalled in step 3:
+9. Install any packages you uninstalled in step 6:
 
-   I only had these 2 packages. You may have different packages.
-
-   - Synology Photos
-   - Synology Application Service
+   - I only had these 2 packages. You may have different packages.
+      - Synology Photos
+      - Synology Application Service
 
