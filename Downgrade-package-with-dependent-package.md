@@ -13,7 +13,7 @@ Uninstalling the depending packages is often not an option or the last way to go
 
 ### Prepare
 - **Do a full system and data backup - just in case**
-- Enable SSH server on the Synology via [Control Center -> Terminal & SNMP].
+- Enable SSH server on the Synology via "Control Center > Terminal & SNMP".
 - Download the older package version here: https://archive.synology.com/download/Package
 - Disable automatic updates entirely or for the package that you want to downgrade.
 
