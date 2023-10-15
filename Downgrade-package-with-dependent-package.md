@@ -28,8 +28,12 @@ Navigate to `/var/packages/` and find the directory of your package, that has a 
 Change:
 `version="1.0.10-0314"`
 
-To:
+To and save:
 `version="1.0.09-0305"`
+
+Open Package Center and click Repair for SAN Manager.
+Package Center will download and install SAN Manager 1.0.09-0305
+
 
 remove the line and save the file.
 5. Repeat step 4 for all packages, that depend on your package to downgrade.
