@@ -17,7 +17,7 @@ Uninstalling the depending packages is often not an option or the last way to go
 - Download the older package version here: https://archive.synology.com/download/Package
 - Disable automatic updates entirely or for the package that you want to downgrade.
 
-### How to downgrade
+### How to downgrade package
 1. Log into your Synology via SSH as an administrative user.
 2. Go to package directory  
 Navigate to `/var/packages/` and find the directory of your package, that has a dependency on the package to downgrade, in my case: `ScsiTarget` in `/var/packages/ScsiTarget`
