@@ -1,3 +1,7 @@
+### To Do
+
+### Done
+
 Update syno_dsm_reinstall to prevent auto updating during DSM install.
 
 I need to change `"smart_nano_enabled":true` to `"smart_nano_enabled":false` in `/usr/syno/etc/update.conf`
