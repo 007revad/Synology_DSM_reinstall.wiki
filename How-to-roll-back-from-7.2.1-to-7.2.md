@@ -41,12 +41,15 @@
       - Synology Application Service
 
 7. Uninstall incompatible default packages via SSH:
-   ```
-   sudo synopkg uninstall StorageManager
-   sudo synopkg uninstall QuickConnect
-   sudo synopkg uninstall ScsiTarget
-   sudo synopkg uninstall SecureSignIn
-   ```
+
+   - You can find the correct package names with `synopkg list --name`
+   - You may have different incompatible packages than the 4 I had:
+      ```
+      sudo synopkg uninstall StorageManager
+      sudo synopkg uninstall QuickConnect
+      sudo synopkg uninstall ScsiTarget
+      sudo synopkg uninstall SecureSignIn
+      ```
 
 8. Re-install "7.2 with Update 1" again to install the correct default package versions.
 
