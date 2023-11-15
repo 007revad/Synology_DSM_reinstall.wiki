@@ -25,7 +25,7 @@
 
 4. Once the NAS has finished rebooting refresh the browser and login. It won't auto-refresh like normal.
 
-   - You'll notice some things are currently broken because they are 7.2.1 versions:
+   - You'll notice some things are currently broken because some packages are still 7.2.1 versions:
       - Storage Manager will be broken (because the DSM 7.2.1 Storage Manager package is still installed).
       - Some packages show in Package Manager as needing repair but they fail to repair.
       - Some default packages show in Package Manager as incompatible.
@@ -53,6 +53,8 @@
       ```
 
 8. Re-install "7.2 with Update 1" again to install the correct default package versions.
+
+    You can use [Synology_DSM_reinstall](https://github.com/007revad/Synology_DSM_reinstall) or do the following:
 
    - Edit /etc/defaults/VERSION again to change these lines:
       ```
