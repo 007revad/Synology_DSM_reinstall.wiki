@@ -42,7 +42,7 @@
 
 7. Uninstall incompatible default packages via SSH:
 
-   - You can find the correct package names with `synopkg list --name`
+   - You can find the correct package names with `synopkg list --name | sort`
    - **Note:** SAN Manager is ScsiTarget
    - You may have different incompatible packages than the 4 I had:
       ```
