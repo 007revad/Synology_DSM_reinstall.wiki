@@ -6,7 +6,7 @@
 
 ### Steps to roll back from 7.2.1 to 7.2 Update 3
 
-1. Via SSH edit /etc/defaults/VERSION to change these lines
+1. Via SSH edit /etc/defaults/VERSION to change these lines to match these values
    ```
    micro="0"
    buildnumber="64569"
