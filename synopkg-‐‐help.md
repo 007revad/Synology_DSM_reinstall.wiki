@@ -17,8 +17,8 @@ command:
   install_from_server <package> [volume] [user] [beta]   Install a package from server.
   uninstall <package>...                                 Uninstall one or more package.
   upgradeall [limitonly] [lang] [user]                   Upgrade all upgradable package.
-  chkupgradepkg [lang]                                   Find all upgradable packages from server, and decide whether
-                                                         to upgrade according to user settings.
+  chkupgradepkg [lang]                                   Find all upgradable packages from server, and decide 
+                                                         whether to upgrade according to user settings.
   checkupdateall [lang] [user]                           Find all upgradable packages from server (use cache first), 
                                                          and decide whether to upgrade according to user settings.
   status <package>                                       Get status of an installed package.
